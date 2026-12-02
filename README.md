@@ -6,7 +6,7 @@
 
 [العربية](#arabic) · [LinkedIn](https://www.linkedin.com/in/ahmedhamdyismail/)
 
-4 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a dashboard, an input area in blue, and automatic integrity checks so you know the numbers tie.
+8 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
 
 ## Tools
 
@@ -14,6 +14,7 @@
 
 <table>
 <tr><td width="50%" valign="top"><a href="01-dcf-valuation/"><img src="01-dcf-valuation/images/dashboard_en.jpg" width="420" alt="DCF Valuation Model"></a><br><b><a href="01-dcf-valuation/">DCF Valuation Model</a></b><br>5-year FCFF, WACC from CAPM, terminal value two ways, scenarios, sensitivity and a football field.<br><sub>نموذج تقييم الشركات بالتدفقات النقدية المخصومة (DCF)</sub></td><td width="50%" valign="top"><a href="02-financial-statement-analysis/"><img src="02-financial-statement-analysis/images/dashboard_en.jpg" width="420" alt="Financial Statement Analysis Dashboard"></a><br><b><a href="02-financial-statement-analysis/">Financial Statement Analysis Dashboard</a></b><br>26 scored ratios, DuPont, vertical/horizontal analysis, 13 red-flag rules on one page.<br><sub>لوحة تحليل القوائم المالية</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="03-financial-distress-prediction/"><img src="03-financial-distress-prediction/images/dashboard_en.jpg" width="420" alt="Financial Distress Prediction Models"></a><br><b><a href="03-financial-distress-prediction/">Financial Distress Prediction Models</a></b><br>12 distress models (Altman and others) side by side, combined into one 0-100 risk index.<br><sub>نماذج التنبؤ بالفشل المالي</sub></td></tr>
 </table>
 
 ### 💧 Planning, cash & performance
@@ -22,12 +23,19 @@
 <tr><td width="50%" valign="top"><a href="04-cash-flow-13-week/"><img src="04-cash-flow-13-week/images/dashboard_en.jpg" width="420" alt="13-Week Cash Flow Forecast"></a><br><b><a href="04-cash-flow-13-week/">13-Week Cash Flow Forecast</a></b><br>Weekly receipts and payments, revolving facility, 3 stress scenarios and forecast vs actual.<br><sub>نموذج التدفقات النقدية لـ 13 أسبوعاً</sub></td><td width="50%" valign="top"><a href="05-budget-variance-analysis/"><img src="05-budget-variance-analysis/images/dashboard_en.jpg" width="420" alt="Budget & Variance Analysis"></a><br><b><a href="05-budget-variance-analysis/">Budget & Variance Analysis</a></b><br>Month / YTD / full-year variances, price-volume-mix and an EBITDA bridge that reconciles.<br><sub>الموازنة وتحليل الانحرافات</sub></td></tr>
 </table>
 
+### 🗂️ Accounting & operations systems
+
+<table>
+<tr><td width="50%" valign="top"><a href="06-accounting-system/"><img src="06-accounting-system/images/dashboard_en.jpg" width="420" alt="Integrated Accounting System"></a><br><b><a href="06-accounting-system/">Integrated Accounting System</a></b><br>Chart of accounts, journal, ledger, trial balance, financial statements and VAT.<br><sub>النظام المحاسبي المتكامل</sub></td><td width="50%" valign="top"><a href="07-inventory-management/"><img src="07-inventory-management/images/dashboard_en.jpg" width="420" alt="Inventory Management System"></a><br><b><a href="07-inventory-management/">Inventory Management System</a></b><br>Stock movements, valuation, reorder levels and ABC analysis.<br><sub>نظام إدارة المخازن</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="08-hr-payroll/"><img src="08-hr-payroll/images/dashboard_en.jpg" width="420" alt="HR & Payroll System (KSA)"></a><br><b><a href="08-hr-payroll/">HR & Payroll System (KSA)</a></b><br>Employee records, payroll, GOSI, end-of-service and WPS under Saudi labor law.<br><sub>نظام شؤون العاملين والرواتب</sub></td></tr>
+</table>
+
 ## Design principles
 
 - **One question per model.** Each workbook opens with the decision it supports, not with a template.
-- **Inputs in blue, formulas in black.** Change the blue cells; everything else recalculates.
+- **Inputs are marked.** Change the blue input cells; everything else recalculates.
 - **Checks built in.** Balances, reconciliations and bridges are tested automatically on a `Checks` sheet.
-- **Bilingual.** The newer models switch every label between English and Arabic from one dropdown on the `Start` sheet.
+- **Bilingual.** Every model switches all labels between English and Arabic from one dropdown (on the `Start` or `Settings` sheet).
 - **Saudi context.** GOSI, Zakat, VAT, WPS and SAR are built in where relevant.
 
 ## Quick start
@@ -50,7 +58,7 @@ All company names and figures in the sample cases are illustrative. The models s
 
 **نماذج Excel مجانية بالعربي والإنجليزي لفرق المالية: التقييم، والتحليل، والنقدية، والموازنات، والعمليات.**
 
-4 ملفات جاهزة للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
+8 ملفات جاهزة للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
 
 ### الأدوات
 
@@ -58,11 +66,18 @@ All company names and figures in the sample cases are illustrative. The models s
 
 - [نموذج تقييم الشركات بالتدفقات النقدية المخصومة (DCF)](01-dcf-valuation/): تدفق نقدي حر لخمس سنوات، WACC بنموذج CAPM، قيمة نهائية بطريقتين، سيناريوهات وحساسية.
 - [لوحة تحليل القوائم المالية](02-financial-statement-analysis/): 26 نسبة مالية بدرجات، تحليل DuPont، تحليل رأسي وأفقي، و13 قاعدة إنذار في صفحة واحدة.
+- [نماذج التنبؤ بالفشل المالي](03-financial-distress-prediction/): 12 نموذجاً للتنبؤ بالفشل المالي (منها ألتمان) جنباً إلى جنب في مؤشر خطر واحد من 0 إلى 100.
 
 **💧 التخطيط والنقدية والأداء**
 
 - [نموذج التدفقات النقدية لـ 13 أسبوعاً](04-cash-flow-13-week/): مقبوضات ومدفوعات أسبوعية، تسهيل بنكي متجدد، 3 سيناريوهات ضغط، ومقارنة التوقع بالفعلي.
 - [الموازنة وتحليل الانحرافات](05-budget-variance-analysis/): انحرافات الشهر والتراكمي والسنة، تحليل السعر والكمية والمزيج، وجسر EBITDA مطابق.
+
+**🗂️ أنظمة المحاسبة والعمليات**
+
+- [النظام المحاسبي المتكامل](06-accounting-system/): دليل الحسابات والقيود والأستاذ وميزان المراجعة والقوائم المالية وضريبة القيمة المضافة.
+- [نظام إدارة المخازن](07-inventory-management/): حركة المخزون والتقييم وحدود إعادة الطلب وتحليل ABC.
+- [نظام شؤون العاملين والرواتب](08-hr-payroll/): بيانات الموظفين والرواتب والتأمينات ومكافأة نهاية الخدمة وحماية الأجور وفق نظام العمل السعودي.
 
 ### طريقة الاستخدام
 
