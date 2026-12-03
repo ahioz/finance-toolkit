@@ -6,7 +6,7 @@
 
 [العربية](#arabic) · [LinkedIn](https://www.linkedin.com/in/ahmedhamdyismail/)
 
-8 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
+11 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
 
 ## Tools
 
@@ -15,6 +15,8 @@
 <tr><td width="50%" valign="top"><a href="03-financial-distress-prediction/"><img src="assets/03-financial-distress-prediction.jpg" width="100%" alt="Financial Distress Prediction Models"></a><br><sub>03 · Valuation & financial analysis</sub><br><b><a href="03-financial-distress-prediction/">Financial Distress Prediction Models</a></b><br>12 distress models (Altman and others) side by side, combined into one 0-100 risk index.<br><sub>نماذج التنبؤ بالفشل المالي</sub></td><td width="50%" valign="top"><a href="04-cash-flow-13-week/"><img src="assets/04-cash-flow-13-week.jpg" width="100%" alt="13-Week Cash Flow Forecast"></a><br><sub>04 · Planning, cash & performance</sub><br><b><a href="04-cash-flow-13-week/">13-Week Cash Flow Forecast</a></b><br>Weekly receipts and payments, revolving facility, 3 stress scenarios and forecast vs actual.<br><sub>نموذج التدفقات النقدية لـ 13 أسبوعاً</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="05-budget-variance-analysis/"><img src="assets/05-budget-variance-analysis.jpg" width="100%" alt="Budget & Variance Analysis"></a><br><sub>05 · Planning, cash & performance</sub><br><b><a href="05-budget-variance-analysis/">Budget & Variance Analysis</a></b><br>Month / YTD / full-year variances, price-volume-mix and an EBITDA bridge that reconciles.<br><sub>الموازنة وتحليل الانحرافات</sub></td><td width="50%" valign="top"><a href="06-accounting-system/"><img src="assets/06-accounting-system.jpg" width="100%" alt="Integrated Accounting System"></a><br><sub>06 · Accounting & operations systems</sub><br><b><a href="06-accounting-system/">Integrated Accounting System</a></b><br>Chart of accounts, journal, ledger, trial balance, financial statements and VAT.<br><sub>النظام المحاسبي المتكامل</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="07-inventory-management/"><img src="assets/07-inventory-management.jpg" width="100%" alt="Inventory Management System"></a><br><sub>07 · Accounting & operations systems</sub><br><b><a href="07-inventory-management/">Inventory Management System</a></b><br>Stock movements, valuation, reorder levels and ABC analysis.<br><sub>نظام إدارة المخازن</sub></td><td width="50%" valign="top"><a href="08-hr-payroll/"><img src="assets/08-hr-payroll.jpg" width="100%" alt="HR & Payroll System (KSA)"></a><br><sub>08 · Accounting & operations systems</sub><br><b><a href="08-hr-payroll/">HR & Payroll System (KSA)</a></b><br>Employee records, payroll, GOSI, end-of-service and WPS under Saudi labor law.<br><sub>نظام شؤون العاملين والرواتب</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="09-break-even-profitability/"><img src="assets/09-break-even-profitability.jpg" width="100%" alt="Break-Even & Profitability Analysis"></a><br><sub>09 · Planning, cash & performance</sub><br><b><a href="09-break-even-profitability/">Break-Even & Profitability Analysis</a></b><br>Contribution by product, break-even, margin of safety, operating leverage, discount and what-if tables.<br><sub>تحليل نقطة التعادل والربحية</sub></td><td width="50%" valign="top"><a href="10-menu-engineering/"><img src="assets/10-menu-engineering.jpg" width="100%" alt="Menu Engineering for Restaurants & Hotels"></a><br><sub>10 · Accounting & operations systems</sub><br><b><a href="10-menu-engineering/">Menu Engineering for Restaurants & Hotels</a></b><br>Stars, Plowhorses, Puzzles and Dogs by category, target prices and the value of acting on the matrix.<br><sub>هندسة قائمة الطعام للمطاعم والفنادق</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="11-ar-aging-collection-forecast/"><img src="assets/11-ar-aging-collection-forecast.jpg" width="100%" alt="Receivables Aging & Collection Forecast"></a><br><sub>11 · Planning, cash & performance</sub><br><b><a href="11-ar-aging-collection-forecast/">Receivables Aging & Collection Forecast</a></b><br>Aging by customer, IFRS 9 expected credit loss, DSO and a 12-week collection forecast with actions.<br><sub>أعمار الديون وتوقع التحصيل</sub></td></tr>
 </table>
 
 ## Design principles
@@ -45,7 +47,7 @@ All company names and figures in the sample cases are illustrative. The models s
 
 **نماذج Excel مجانية بالعربي والإنجليزي لفرق المالية: التقييم، والتحليل، والنقدية، والموازنات، والعمليات.**
 
-8 ملفات جاهزة للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
+11 ملفات جاهزة للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
 
 ### الأدوات
 
@@ -59,12 +61,15 @@ All company names and figures in the sample cases are illustrative. The models s
 
 - [نموذج التدفقات النقدية لـ 13 أسبوعاً](04-cash-flow-13-week/): مقبوضات ومدفوعات أسبوعية، تسهيل بنكي متجدد، 3 سيناريوهات ضغط، ومقارنة التوقع بالفعلي.
 - [الموازنة وتحليل الانحرافات](05-budget-variance-analysis/): انحرافات الشهر والتراكمي والسنة، تحليل السعر والكمية والمزيج، وجسر EBITDA مطابق.
+- [تحليل نقطة التعادل والربحية](09-break-even-profitability/): هامش المساهمة لكل منتج ونقطة التعادل وهامش الأمان والرافعة التشغيلية وجداول الخصم وماذا لو.
+- [أعمار الديون وتوقع التحصيل](11-ar-aging-collection-forecast/): أعمار الديون لكل عميل ومخصص الخسائر المتوقعة وأيام التحصيل وتوقع التحصيل لـ 12 أسبوعاً مع إجراءات.
 
 **🗂️ أنظمة المحاسبة والعمليات**
 
 - [النظام المحاسبي المتكامل](06-accounting-system/): دليل الحسابات والقيود والأستاذ وميزان المراجعة والقوائم المالية وضريبة القيمة المضافة.
 - [نظام إدارة المخازن](07-inventory-management/): حركة المخزون والتقييم وحدود إعادة الطلب وتحليل ABC.
 - [نظام شؤون العاملين والرواتب](08-hr-payroll/): بيانات الموظفين والرواتب والتأمينات ومكافأة نهاية الخدمة وحماية الأجور وفق نظام العمل السعودي.
+- [هندسة قائمة الطعام للمطاعم والفنادق](10-menu-engineering/): النجوم وأحصنة العمل والألغاز والكلاب حسب القسم، والأسعار المستهدفة وقيمة تنفيذ الإجراءات.
 
 ### طريقة الاستخدام
 
