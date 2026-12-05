@@ -6,7 +6,7 @@
 
 [العربية](#arabic) · [LinkedIn](https://www.linkedin.com/in/ahmedhamdyismail/)
 
-11 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
+12 ready-to-use workbooks, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
 
 ## Tools
 
@@ -16,7 +16,7 @@
 <tr><td width="50%" valign="top"><a href="05-budget-variance-analysis/"><img src="assets/05-budget-variance-analysis.jpg" width="100%" alt="Budget & Variance Analysis"></a><br><sub>05 · Planning, cash & performance</sub><br><b><a href="05-budget-variance-analysis/">Budget & Variance Analysis</a></b><br>Month / YTD / full-year variances, price-volume-mix and an EBITDA bridge that reconciles.<br><sub>الموازنة وتحليل الانحرافات</sub></td><td width="50%" valign="top"><a href="06-accounting-system/"><img src="assets/06-accounting-system.jpg" width="100%" alt="Integrated Accounting System"></a><br><sub>06 · Accounting & operations systems</sub><br><b><a href="06-accounting-system/">Integrated Accounting System</a></b><br>Chart of accounts, journal, ledger, trial balance, financial statements and VAT.<br><sub>النظام المحاسبي المتكامل</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="07-inventory-management/"><img src="assets/07-inventory-management.jpg" width="100%" alt="Inventory Management System"></a><br><sub>07 · Accounting & operations systems</sub><br><b><a href="07-inventory-management/">Inventory Management System</a></b><br>Stock movements, valuation, reorder levels and ABC analysis.<br><sub>نظام إدارة المخازن</sub></td><td width="50%" valign="top"><a href="08-hr-payroll/"><img src="assets/08-hr-payroll.jpg" width="100%" alt="HR & Payroll System (KSA)"></a><br><sub>08 · Accounting & operations systems</sub><br><b><a href="08-hr-payroll/">HR & Payroll System (KSA)</a></b><br>Employee records, payroll, GOSI, end-of-service and WPS under Saudi labor law.<br><sub>نظام شؤون العاملين والرواتب</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="09-break-even-profitability/"><img src="assets/09-break-even-profitability.jpg" width="100%" alt="Break-Even & Profitability Analysis"></a><br><sub>09 · Planning, cash & performance</sub><br><b><a href="09-break-even-profitability/">Break-Even & Profitability Analysis</a></b><br>Contribution by product, break-even, margin of safety, operating leverage, discount and what-if tables.<br><sub>تحليل نقطة التعادل والربحية</sub></td><td width="50%" valign="top"><a href="10-menu-engineering/"><img src="assets/10-menu-engineering.jpg" width="100%" alt="Menu Engineering for Restaurants & Hotels"></a><br><sub>10 · Accounting & operations systems</sub><br><b><a href="10-menu-engineering/">Menu Engineering for Restaurants & Hotels</a></b><br>Stars, Plowhorses, Puzzles and Dogs by category, target prices and the value of acting on the matrix.<br><sub>هندسة قائمة الطعام للمطاعم والفنادق</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="11-ar-aging-collection-forecast/"><img src="assets/11-ar-aging-collection-forecast.jpg" width="100%" alt="Receivables Aging & Collection Forecast"></a><br><sub>11 · Planning, cash & performance</sub><br><b><a href="11-ar-aging-collection-forecast/">Receivables Aging & Collection Forecast</a></b><br>Aging by customer, IFRS 9 expected credit loss, DSO and a 12-week collection forecast with actions.<br><sub>أعمار الديون وتوقع التحصيل</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="11-ar-aging-collection-forecast/"><img src="assets/11-ar-aging-collection-forecast.jpg" width="100%" alt="Receivables Aging & Collection Forecast"></a><br><sub>11 · Planning, cash & performance</sub><br><b><a href="11-ar-aging-collection-forecast/">Receivables Aging & Collection Forecast</a></b><br>Aging by customer, IFRS 9 expected credit loss, DSO and a 12-week collection forecast with actions.<br><sub>أعمار الديون وتوقع التحصيل</sub></td><td width="50%" valign="top"><a href="12-zakat-calculator/"><img src="assets/12-zakat-calculator.jpg" width="100%" alt="Zakat Calculator (ZATCA)"></a><br><sub>12 · Zakat & tax</sub><br><b><a href="12-zakat-calculator/">Zakat Calculator (ZATCA)</a></b><br>Zakat base from the year-end balance sheet under the 1445H regulations: liability placement, deductions, minimum and maximum limits, rate and provision check.<br><sub>حاسبة الزكاة</sub></td></tr>
 </table>
 
 ## Design principles
@@ -47,7 +47,7 @@ All company names and figures in the sample cases are illustrative. The models s
 
 **نماذج Excel مجانية بالعربي والإنجليزي لفرق المالية: التقييم، والتحليل، والنقدية، والموازنات، والعمليات.**
 
-11 ملفات جاهزة للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
+12 ملفاً جاهزاً للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
 
 ### الأدوات
 
@@ -70,6 +70,10 @@ All company names and figures in the sample cases are illustrative. The models s
 - [نظام إدارة المخازن](07-inventory-management/): حركة المخزون والتقييم وحدود إعادة الطلب وتحليل ABC.
 - [نظام شؤون العاملين والرواتب](08-hr-payroll/): بيانات الموظفين والرواتب والتأمينات ومكافأة نهاية الخدمة وحماية الأجور وفق نظام العمل السعودي.
 - [هندسة قائمة الطعام للمطاعم والفنادق](10-menu-engineering/): النجوم وأحصنة العمل والألغاز والكلاب حسب القسم، والأسعار المستهدفة وقيمة تنفيذ الإجراءات.
+
+**🧾 الزكاة والضرائب**
+
+- [حاسبة الزكاة](12-zakat-calculator/): الوعاء الزكوي من الميزانية الختامية وفق لائحة 1445هـ: توجيه الالتزامات والحسميات والحد الأدنى والأعلى والنسبة ومطابقة المخصص.
 
 ### طريقة الاستخدام
 
