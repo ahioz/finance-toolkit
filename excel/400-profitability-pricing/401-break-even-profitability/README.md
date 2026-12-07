@@ -2,7 +2,7 @@
 
 **تحليل نقطة التعادل والربحية**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > A 10% discount needs 35% more units just to earn the same profit.
 
