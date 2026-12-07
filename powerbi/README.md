@@ -1,0 +1,22 @@
+# Power BI dashboards
+
+[⬅ All tools](../README.md)
+
+Power BI versions of the finance tools, using the same codes as the `excel/` folder: `201` here is the dashboard for `201` in Excel. Each dashboard folder will hold the `.pbix` file, its sample data as CSV, screenshots, and a README with the data model and DAX measures.
+
+<div dir="rtl">
+
+لوحات Power BI لنفس الأدوات، وبنفس أكواد فولدر `excel/`: الكود `201` هنا هو لوحة الأداة `201` في Excel. كل فولدر لوحة فيه ملف `.pbix` وبياناته التجريبية بصيغة CSV وصور وملف README فيه نموذج البيانات ومقاييس DAX.
+
+</div>
+
+| Code | Area | Status |
+|---|---|---|
+| 100 | Financial reporting | coming soon |
+| 200 | Budget & planning | coming soon |
+| 300 | Cash & working capital | coming soon |
+| 400 | Profitability & pricing | coming soon |
+| 500 | Investment & valuation | coming soon |
+| 600 | Zakat & tax (KSA) | coming soon |
+| 700 | Inventory | coming soon |
+| 800 | HR & payroll | coming soon |
