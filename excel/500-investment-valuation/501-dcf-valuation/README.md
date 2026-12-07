@@ -2,7 +2,7 @@
 
 **نموذج تقييم الشركات بالتدفقات النقدية المخصومة (DCF)**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > 74% of this company's value comes from cash flows after year 5.
 
