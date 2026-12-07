@@ -2,7 +2,7 @@
 
 **حاسبة الزكاة**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Booked zakat: SAR 200K. Zakat actually due under the new rules: SAR 240K.
 
