@@ -2,7 +2,7 @@
 
 **أعمار الديون وتوقع التحصيل**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Customers paying 33 days late can tie up SAR 5.2M of your cash.
 
