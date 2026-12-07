@@ -2,7 +2,7 @@
 
 **نماذج التنبؤ بالفشل المالي**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > A company rarely runs out of cash by surprise. It runs out of time to fix what the numbers were already saying.
 
