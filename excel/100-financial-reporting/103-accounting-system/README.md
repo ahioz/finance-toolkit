@@ -2,7 +2,7 @@
 
 **النظام المحاسبي المتكامل**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Most accounting errors don't come from a lack of skill. They come from the manual steps between the journal and the financial statements.
 
