@@ -2,7 +2,7 @@
 
 **هندسة قائمة الطعام للمطاعم والفنادق**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > The best-selling dish on this menu has a 42% food cost.
 
