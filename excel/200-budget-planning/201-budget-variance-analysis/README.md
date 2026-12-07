@@ -2,7 +2,7 @@
 
 **الموازنة وتحليل الانحرافات**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Revenue: +2.9% vs budget. EBITDA: -18.6%. Same company, same 11 months.
 
