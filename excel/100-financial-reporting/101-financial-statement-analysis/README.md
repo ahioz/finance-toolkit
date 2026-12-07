@@ -2,7 +2,7 @@
 
 **لوحة تحليل القوائم المالية**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Net income: +30%. Operating cash flow: -70%. Same company, same 5 years.
 
