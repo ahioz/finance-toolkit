@@ -2,7 +2,7 @@
 
 **نموذج التدفقات النقدية لـ 13 أسبوعاً**
 
-[⬅ All tools](../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [العربية](#arabic)
 
 > Same company, same sales. Customers pay 2 weeks later, and the credit line it needs jumps from SAR 0.4M to SAR 2.9M.
 
