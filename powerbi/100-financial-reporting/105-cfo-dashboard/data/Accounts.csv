@@ -1,0 +1,32 @@
+AccountCode,AccountName,Statement,Class,ISKey,BSKey,BSGroup,CFKey,CFSection,IsDA
+1010,Cash and bank balances,BS,Asset,,CASH,CA,CASH,Cash,0
+1110,Trade receivables,BS,Asset,,AR,CA,AR,Operating,0
+1210,Inventories,BS,Asset,,INV,CA,INV,Operating,0
+1310,Prepayments and other receivables,BS,Asset,,PREP,CA,PREP,Operating,0
+1510,Property and equipment - cost,BS,Asset,,PPE,NCA,CAPEX,Investing,0
+1520,Property and equipment - accumulated depreciation,BS,Asset,,PPE,NCA,DA,Operating,0
+1610,Intangible assets - cost,BS,Asset,,INTANG,NCA,CAPEX_INT,Investing,0
+1620,Intangible assets - accumulated amortisation,BS,Asset,,INTANG,NCA,DA,Operating,0
+2010,Trade payables,BS,Liability,,AP,CL,AP,Operating,0
+2110,Accruals and other payables,BS,Liability,,ACCR,CL,ACCR,Operating,0
+2210,Zakat payable,BS,Liability,,ZAKP,CL,ZAKP,Operating,0
+2310,Short-term Murabaha financing,BS,Liability,,STB,CL,STB,Financing,0
+2410,Long-term borrowings,BS,Liability,,LTB,NCL,LTB,Financing,0
+2510,Employees' end-of-service benefits,BS,Liability,,EOSB,NCL,EOSB,Operating,0
+3010,Share capital,BS,Equity,,SC,EQ,SC,Financing,0
+3110,Retained earnings,BS,Equity,,RE,EQ,DIV,Financing,0
+4010,Sales - building materials,IS,Income,REV,RE,EQ,NP,Operating,0
+4020,Delivery and installation services,IS,Income,REV,RE,EQ,NP,Operating,0
+5010,Cost of goods sold,IS,Expense,COS,RE,EQ,NP,Operating,0
+5020,Warehouse and direct staff costs,IS,Expense,COS,RE,EQ,NP,Operating,0
+5030,Depreciation - warehouses and fleet,IS,Expense,COS,RE,EQ,NP,Operating,1
+6010,Sales staff costs,IS,Expense,SND,RE,EQ,NP,Operating,0
+6020,Marketing,IS,Expense,SND,RE,EQ,NP,Operating,0
+6030,Distribution and logistics,IS,Expense,SND,RE,EQ,NP,Operating,0
+6110,Admin staff costs,IS,Expense,GNA,RE,EQ,NP,Operating,0
+6120,End-of-service benefits charge,IS,Expense,GNA,RE,EQ,NP,Operating,0
+6130,"Rent, utilities and IT",IS,Expense,GNA,RE,EQ,NP,Operating,0
+6140,Depreciation and amortisation - head office,IS,Expense,GNA,RE,EQ,NP,Operating,1
+7010,Other income,IS,Income,OI,RE,EQ,NP,Operating,0
+8110,Finance costs,IS,Expense,FIN,RE,EQ,NP,Operating,0
+9010,Zakat,IS,Expense,ZAK,RE,EQ,NP,Operating,0
