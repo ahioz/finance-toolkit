@@ -1,0 +1,49 @@
+Presentation,LineOrder,LineKey,LineLabel,RowType
+IAS 1,2,REV,Revenue,Line
+IAS 1,3,COS,Cost of revenue,Line
+IAS 1,5,GP,Gross profit,Subtotal
+IAS 1,6,SND,Selling and distribution expenses,Line
+IAS 1,7,GNA,General and administrative expenses,Line
+IAS 1,8,ECL,Impairment loss on trade receivables,Line
+IAS 1,10,OOI,"Other income, net",Line
+IAS 1,13,OP,Operating profit,Subtotal
+IAS 1,14,FININC,Finance income,Line
+IAS 1,15,FINCOST,Finance costs,Line
+IAS 1,17,ASSOC,Share of profit of associate,Line
+IAS 1,27,PBT,Profit before zakat and income tax,Subtotal
+IAS 1,28,ZAKTAX,Zakat and income tax,Line
+IAS 1,32,PCO,Profit from continuing operations,Subtotal
+IAS 1,34,DISC,Profit/(loss) from discontinued operation,Line
+IAS 1,35,NP,Profit for the year,Total
+IAS 1,36,OWN,Attributable to owners of the parent,Memo
+IAS 1,37,NCI,Attributable to non-controlling interests,Memo
+IFRS 18,1,H_OP,OPERATING CATEGORY,Header
+IFRS 18,2,REV,Revenue,Line
+IFRS 18,4,COS,Cost of sales,Line
+IFRS 18,5,GP,Gross profit,Subtotal
+IFRS 18,6,SND,Selling and distribution expenses,Line
+IFRS 18,7,GNA,General and administrative expenses,Line
+IFRS 18,9,ECL,Impairment losses on trade receivables,Line
+IFRS 18,11,OOI,"Other operating income/(expenses), net",Line
+IFRS 18,12,ZAKAT_OP,Zakat,Line
+IFRS 18,13,OP,Operating profit,Subtotal
+IFRS 18,16,H_INV,INVESTING CATEGORY,Header
+IFRS 18,17,INV_ASSOC,Share of profit of associate,Line
+IFRS 18,18,INV_PROP,Income from investment property,Line
+IFRS 18,19,INV_DIV,Dividends and gains on investments,Line
+IFRS 18,20,INV_CASH,Income from cash and Murabaha deposits,Line
+IFRS 18,21,PBFIT,Profit before financing and income taxes,Subtotal
+IFRS 18,22,H_FIN,FINANCING CATEGORY,Header
+IFRS 18,23,FIN_BORR,Interest and FX on borrowings,Line
+IFRS 18,24,FIN_LEASE,Interest on lease liabilities,Line
+IFRS 18,25,FIN_EOSB,Interest on EOSB and provisions,Line
+IFRS 18,26,PBT,Profit before income taxes,Subtotal
+IFRS 18,29,H_TAX,INCOME TAXES CATEGORY,Header
+IFRS 18,30,ZAKAT_TAX,Zakat (substitute for income tax),Line
+IFRS 18,31,TAX,Income tax,Line
+IFRS 18,32,PCO,Profit from continuing operations,Subtotal
+IFRS 18,33,H_DIS,DISCONTINUED OPERATIONS,Header
+IFRS 18,34,DISC,Profit/(loss) from discontinued operation,Line
+IFRS 18,35,NP,Profit for the year,Total
+IFRS 18,36,OWN,Attributable to owners of the parent,Memo
+IFRS 18,37,NCI,Attributable to non-controlling interests,Memo

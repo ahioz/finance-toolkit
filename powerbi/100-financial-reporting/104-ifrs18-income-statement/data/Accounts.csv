@@ -1,0 +1,42 @@
+AccountCode,AccountName,IAS1Key,IFRS18Category,IFRS18Key,Function,Nature,ReclassReason,MPMItem
+4010,Sales - building materials,REV,Operating,REV,Revenue,Revenue,,
+4020,Sales - trading goods,REV,Operating,REV,Revenue,Revenue,,
+4030,Service and installation revenue,REV,Operating,REV,Revenue,Revenue,,
+5010,Raw materials consumed,COS,Operating,COS,Cost of sales,Raw materials and goods,,
+5020,Cost of trading goods sold,COS,Operating,COS,Cost of sales,Raw materials and goods,,
+5030,Operations staff costs,COS,Operating,COS,Cost of sales,Employee benefits,,
+5040,Depreciation - plant and machinery,COS,Operating,COS,Cost of sales,Depreciation,,D&A
+5050,Factory utilities and maintenance,COS,Operating,COS,Cost of sales,Other expenses,,
+5060,Inventory write-down,COS,Operating,COS,Cost of sales,Inventory write-downs,,
+5070,Freight inward and customs,COS,Operating,COS,Cost of sales,Other expenses,,
+6010,Sales staff costs,SND,Operating,SND,Selling & distribution,Employee benefits,,
+6020,Marketing and advertising,SND,Operating,SND,Selling & distribution,Other expenses,,
+6030,Distribution and delivery,SND,Operating,SND,Selling & distribution,Other expenses,,
+6040,Depreciation - vehicles and showrooms,SND,Operating,SND,Selling & distribution,Depreciation,,D&A
+6050,Depreciation - right-of-use assets,SND,Operating,SND,Selling & distribution,Depreciation,,D&A
+6110,Admin staff costs,GNA,Operating,GNA,G&A,Employee benefits,,
+6120,EOSB interest cost,GNA,Financing,FIN_EOSB,Financing,Interest,EOSB interest cost moves to financing,
+6130,Professional fees,GNA,Operating,GNA,G&A,Other expenses,,
+6140,IT and software subscriptions,GNA,Operating,GNA,G&A,Other expenses,,
+6150,Depreciation - offices,GNA,Operating,GNA,G&A,Depreciation,,D&A
+6160,Amortisation - ERP software,GNA,Operating,GNA,G&A,Amortisation,,D&A
+6170,Restructuring costs (branch closure),GNA,Operating,GNA,G&A,Other expenses,,Restructuring
+6180,Short-term lease rent,GNA,Operating,GNA,G&A,Other expenses,,
+6190,Bank charges,GNA,Operating,GNA,G&A,Other expenses,,
+6210,Expected credit losses - trade receivables,ECL,Operating,ECL,Receivables impairment,Impairment losses,,
+6220,"Impairment of property, plant and equipment",OOI,Operating,OOI,Other operating,Impairment losses,,Impairment
+7010,Rental income - investment property,OOI,Investing,INV_PROP,Investing,Investment income,Investment property income moves to investing,
+7020,Dividend income - equity investments,OOI,Investing,INV_DIV,Investing,Investment income,Dividends and investment gains move to investing,
+7030,Gain on sale of equity investments,OOI,Investing,INV_DIV,Investing,Investment income,Dividends and investment gains move to investing,
+7040,"Gain on disposal of property, plant and equipment",OOI,Operating,OOI,Other operating,Other income,,
+7050,FX gain/(loss) - trade balances,OOI,Operating,OOI,Other operating,Other income,,
+7060,FX gain/(loss) - USD borrowings,OOI,Financing,FIN_BORR,Financing,Interest,FX on USD borrowings moves to financing,
+7070,Scrap sales,OOI,Operating,OOI,Other operating,Other income,,
+8010,Murabaha deposit income,FININC,Investing,INV_CASH,Investing,Investment income,,
+8110,Interest on bank borrowings,FINCOST,Financing,FIN_BORR,Financing,Interest,,
+8120,Interest on lease liabilities,FINCOST,Financing,FIN_LEASE,Financing,Interest,,
+8130,Unwinding of discount on provisions,FINCOST,Financing,FIN_EOSB,Financing,Interest,,
+8210,Share of profit of associate,ASSOC,Investing,INV_ASSOC,Investing,Investment income,,
+9010,Zakat,ZAKTAX,Operating,ZAKAT,Zakat,Zakat,Zakat moves into operating (current IFRS 18 wording),Zakat
+9020,Income tax (foreign shareholding),ZAKTAX,Income taxes,TAX,Income taxes,Income tax,,
+9510,Loss from discontinued operation (plastics),DISC,Discontinued,DISC,Discontinued,Discontinued,,

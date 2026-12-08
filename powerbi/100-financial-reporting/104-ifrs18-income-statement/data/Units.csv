@@ -1,0 +1,8 @@
+UnitCode,UnitName,Segment,City,GroupOwnership
+MFG-RUH,Riyadh plant,Manufacturing,Riyadh,1.0
+MFG-DMM,Dammam plant,Manufacturing,Dammam,1.0
+TRD-RUH,Trading - Riyadh,Trading,Riyadh,0.8
+TRD-JED,Trading - Jeddah,Trading,Jeddah,0.8
+TRD-DMM,Trading - Dammam,Trading,Dammam,0.8
+HQ,Head office,Corporate,Riyadh,1.0
+DISC,Plastics unit (discontinued),Discontinued,Riyadh,1.0
