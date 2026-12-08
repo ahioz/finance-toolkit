@@ -12,7 +12,7 @@ Power BI versions of the finance tools, using the same codes as the `excel/` fol
 
 | Code | Area | Status |
 |---|---|---|
-| 100 | Financial reporting | coming soon |
+| 100 | Financial reporting | [104 IFRS 18 income statement](100-financial-reporting/104-ifrs18-income-statement/) |
 | 200 | Budget & planning | coming soon |
 | 300 | Cash & working capital | coming soon |
 | 400 | Profitability & pricing | coming soon |
