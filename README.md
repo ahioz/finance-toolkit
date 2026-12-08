@@ -6,7 +6,7 @@
 
 [العربية](#arabic) · [LinkedIn](https://www.linkedin.com/in/ahmedhamdyismail/)
 
-13 ready-to-use Excel workbooks (Power BI dashboards are being added), each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
+13 ready-to-use Excel workbooks and a growing set of Power BI dashboards, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
 
 ## How this repository is organised
 
@@ -19,7 +19,7 @@ powerbi/  → dashboards (.pbix) with sample data (CSV)
 
 | Code | Area | Excel | Power BI |
 |---|---|---|---|
-| 100 | Financial reporting | [101 Financial statement analysis](excel/100-financial-reporting/101-financial-statement-analysis/) · [102 Financial distress prediction](excel/100-financial-reporting/102-financial-distress-prediction/) · [103 Accounting system](excel/100-financial-reporting/103-accounting-system/) | coming soon |
+| 100 | Financial reporting | [101 Financial statement analysis](excel/100-financial-reporting/101-financial-statement-analysis/) · [102 Financial distress prediction](excel/100-financial-reporting/102-financial-distress-prediction/) · [103 Accounting system](excel/100-financial-reporting/103-accounting-system/) | [104 IFRS 18 income statement](powerbi/100-financial-reporting/104-ifrs18-income-statement/) |
 | 200 | Budget & planning | [201 Budget & variance analysis](excel/200-budget-planning/201-budget-variance-analysis/) | coming soon |
 | 300 | Cash & working capital | [301 13-week cash flow](excel/300-cash-working-capital/301-cash-flow-13-week/) · [302 Receivables aging & collection](excel/300-cash-working-capital/302-ar-aging-collection-forecast/) | coming soon |
 | 400 | Profitability & pricing | [401 Break-even & profitability](excel/400-profitability-pricing/401-break-even-profitability/) · [402 Menu engineering](excel/400-profitability-pricing/402-menu-engineering/) | coming soon |
