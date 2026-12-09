@@ -1,0 +1,17 @@
+Customer,Segment,RebatePct,CommissionPct,DeliveryPerMonth,MerchandisingPerMonth,PaymentDays
+Al Noor Hypermarkets,Modern trade,0.05,0.01,32000,48000,115
+Gulf Retail Group,Modern trade,0.025,0.01,15000,14000,72
+Riyadh Catering Co.,Food service,0.0,0.02,9000,0,65
+Eastern Hotels,Food service,0.0,0.02,14000,0,130
+Jeddah Mini Markets,Traditional trade,0.0,0.025,5000,0,38
+Qassim Traders,Traditional trade,0.0,0.025,9000,0,80
+Madinah Restaurants,Food service,0.0,0.02,4000,0,45
+Coastal Foods,Traditional trade,0.0,0.025,11000,0,150
+Dammam Supermarkets,Modern trade,0.015,0.01,8000,6000,65
+Abha Family Stores,Traditional trade,0.0,0.025,6000,0,48
+Najd Hospitality,Food service,0.0,0.02,6000,0,125
+Taif Grocery Chain,Traditional trade,0.0,0.025,4000,0,55
+Red Sea Resorts,Food service,0.0,0.02,38000,0,155
+Hail Wholesale,Traditional trade,0.0,0.025,12000,0,90
+Capital Schools Catering,Food service,0.0,0.02,3000,0,48
+Yanbu Markets,Traditional trade,0.0,0.025,3000,0,55
