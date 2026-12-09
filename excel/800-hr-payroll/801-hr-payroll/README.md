@@ -2,7 +2,7 @@
 
 **نظام شؤون العاملين والرواتب**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/800-hr-payroll/801-hr-payroll/) · [العربية](#arabic)
 
 > Payroll is where small errors turn into big trust problems. One wrong GOSI rate, one missed sick-leave rule, and it's the employee who notices first.
 

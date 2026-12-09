@@ -2,7 +2,7 @@
 
 **دراسة الجدوى**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/500-investment-valuation/502-feasibility-study/) · [العربية](#arabic)
 
 > The café was profitable on paper. The bank would still say no in year 1.
 

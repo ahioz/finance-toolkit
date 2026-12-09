@@ -2,7 +2,7 @@
 
 **هندسة قائمة الطعام للمطاعم والفنادق**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/400-profitability-pricing/402-menu-engineering/) · [العربية](#arabic)
 
 > The best-selling dish on this menu has a 42% food cost.
 

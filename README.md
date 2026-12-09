@@ -2,11 +2,11 @@
 
 **Free, bilingual (English / Arabic) Excel models and Power BI dashboards for finance teams, organised by finance area.**
 
-<p><img alt="Excel" src="https://img.shields.io/badge/Excel-formulas%20only-217346?logo=microsoftexcel&logoColor=white"> <img alt="Languages" src="https://img.shields.io/badge/Language-EN%20%7C%20AR-1f3864"> <img alt="No macros" src="https://img.shields.io/badge/macros-none-lightgrey"> <img alt="License" src="https://img.shields.io/badge/license-CC%20BY%204.0-blue"></p>
+<p><img alt="Excel" src="https://img.shields.io/badge/Excel-formulas%20only-217346?logo=microsoftexcel&logoColor=white"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-dashboards-F2C811?logo=powerbi&logoColor=black"> <img alt="Languages" src="https://img.shields.io/badge/Language-EN%20%7C%20AR-1f3864"> <img alt="No macros" src="https://img.shields.io/badge/macros-none-lightgrey"> <img alt="License" src="https://img.shields.io/badge/license-CC%20BY%204.0-blue"></p>
 
 [العربية](#arabic) · [LinkedIn](https://www.linkedin.com/in/ahmedhamdyismail/)
 
-13 ready-to-use Excel workbooks and a growing set of Power BI dashboards, each built around a real finance question and shipped with an illustrative sample case. Every model runs on plain Excel formulas: no macros, no add-ins, nothing to enable. Each has a one-page dashboard, clearly marked input cells and automatic integrity checks so you know the numbers tie.
+Ready-to-use Excel workbooks and Power BI dashboards, each built around a real finance question and shipped with an illustrative sample case. The Excel models run on plain formulas: no macros, no add-ins, nothing to enable, with marked input cells and automatic checks so you know the numbers tie. Each Power BI dashboard reads one Excel template that you fill in, so it works on your own numbers after a single Refresh.
 
 ## How this repository is organised
 
@@ -14,7 +14,7 @@ Two top-level folders, one code system. Each **area** has a 3-digit code (100, 2
 
 ```
 excel/    → workbooks (.xlsx), formulas only
-powerbi/  → dashboards (.pbix) with sample data (CSV)
+powerbi/  → dashboards (.pbix) with an Excel data template and sample data (CSV)
 ```
 
 | Code | Area | Excel | Power BI |
@@ -40,19 +40,33 @@ powerbi/  → dashboards (.pbix) with sample data (CSV)
 <tr><td width="50%" valign="top"><a href="excel/800-hr-payroll/801-hr-payroll/"><img src="assets/08-hr-payroll.jpg" width="100%" alt="HR & Payroll System (KSA)"></a><br><sub>801 · HR & payroll</sub><br><b><a href="excel/800-hr-payroll/801-hr-payroll/">HR & Payroll System (KSA)</a></b><br>Employee records, payroll, GOSI, end-of-service and WPS under Saudi labor law.<br><sub>نظام شؤون العاملين والرواتب</sub></td></tr>
 </table>
 
+## Power BI dashboards
+
+Each dashboard opens with sample data. To use your own numbers, fill in its Excel template, save it in `C:\FinanceToolkit\` and click **Refresh**. [All dashboards](powerbi/)
+
+<table>
+<tr><td width="50%" valign="top"><a href="powerbi/100-financial-reporting/101-statement-analysis/"><img src="powerbi/100-financial-reporting/101-statement-analysis/images/01-overview.png" width="100%" alt="Financial Statement Analysis (Power BI)"></a><br><sub>101 · Financial reporting</sub><br><b><a href="powerbi/100-financial-reporting/101-statement-analysis/">Financial Statement Analysis</a></b><br>Health score from 26 ratios, red flags and DuPont, for any of five years.<br><sub>لوحة تحليل القوائم المالية</sub></td><td width="50%" valign="top"><a href="powerbi/100-financial-reporting/102-distress-prediction/"><img src="powerbi/100-financial-reporting/102-distress-prediction/images/01-overview.png" width="100%" alt="Financial Distress Prediction (Power BI)"></a><br><sub>102 · Financial reporting</sub><br><b><a href="powerbi/100-financial-reporting/102-distress-prediction/">Financial Distress Prediction</a></b><br>Nine distress models vote; a 0-100 risk index, Piotroski, Beneish and scenarios.<br><sub>التنبؤ بالفشل المالي</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/100-financial-reporting/104-ifrs18-income-statement/"><img src="powerbi/100-financial-reporting/104-ifrs18-income-statement/images/01-overview.png" width="100%" alt="IFRS 18 Income Statement (Power BI)"></a><br><sub>104 · Financial reporting</sub><br><b><a href="powerbi/100-financial-reporting/104-ifrs18-income-statement/">IFRS 18 Income Statement</a></b><br>The same P&L under IAS 1 and IFRS 18, the transition bridge and the MPM reconciliation.<br><sub>قائمة الدخل وفق IFRS 18</sub></td><td width="50%" valign="top"><a href="powerbi/100-financial-reporting/105-cfo-dashboard/"><img src="powerbi/100-financial-reporting/105-cfo-dashboard/images/01-overview.png" width="100%" alt="CFO Dashboard (Power BI)"></a><br><sub>105 · Financial reporting</sub><br><b><a href="powerbi/100-financial-reporting/105-cfo-dashboard/">CFO Dashboard</a></b><br>Income statement, balance sheet and cash flow from one trial balance, plus a DuPont tree.<br><sub>لوحة المدير المالي</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/200-budget-planning/201-budget-vs-actual/"><img src="powerbi/200-budget-planning/201-budget-vs-actual/images/01-overview.png" width="100%" alt="Budget vs Actual vs Prior Year (Power BI)"></a><br><sub>201 · Budget & planning</sub><br><b><a href="powerbi/200-budget-planning/201-budget-vs-actual/">Budget vs Actual vs Prior Year</a></b><br>Variances by line, account and cost centre, an EBITDA bridge and price-volume-mix.<br><sub>الموازنة مقابل الفعلي والسنة السابقة</sub></td><td width="50%" valign="top"><a href="powerbi/300-cash-working-capital/301-cash-flow-13-week/"><img src="powerbi/300-cash-working-capital/301-cash-flow-13-week/images/01-overview.png" width="100%" alt="13-Week Cash Flow (Power BI)"></a><br><sub>301 · Cash & working capital</sub><br><b><a href="powerbi/300-cash-working-capital/301-cash-flow-13-week/">13-Week Cash Flow</a></b><br>Weekly cash position, facility use, a stress test and forecast vs actual.<br><sub>التدفقات النقدية لـ 13 أسبوعاً</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/300-cash-working-capital/302-receivables-collection/"><img src="powerbi/300-cash-working-capital/302-receivables-collection/images/01-overview.png" width="100%" alt="Receivables Aging & Collection (Power BI)"></a><br><sub>302 · Cash & working capital</sub><br><b><a href="powerbi/300-cash-working-capital/302-receivables-collection/">Receivables Aging & Collection</a></b><br>Aging, expected credit loss, DSO and a 12-week collection forecast by customer.<br><sub>أعمار الديون وتوقع التحصيل</sub></td><td width="50%" valign="top"><a href="powerbi/400-profitability-pricing/401-product-customer-profitability/"><img src="powerbi/400-profitability-pricing/401-product-customer-profitability/images/01-overview.png" width="100%" alt="Product & Customer Profitability (Power BI)"></a><br><sub>401 · Profitability & pricing</sub><br><b><a href="powerbi/400-profitability-pricing/401-product-customer-profitability/">Product & Customer Profitability</a></b><br>Margin after discounts, rebates, delivery and the cost of slow payment.<br><sub>ربحية المنتجات والعملاء</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/400-profitability-pricing/402-menu-engineering/"><img src="powerbi/400-profitability-pricing/402-menu-engineering/images/01-overview.png" width="100%" alt="Menu Engineering (Power BI)"></a><br><sub>402 · Profitability & pricing</sub><br><b><a href="powerbi/400-profitability-pricing/402-menu-engineering/">Menu Engineering</a></b><br>Stars, Plowhorses, Puzzles and Dogs, target prices and the value of acting.<br><sub>هندسة قائمة الطعام</sub></td><td width="50%" valign="top"><a href="powerbi/500-investment-valuation/501-dcf-valuation/"><img src="powerbi/500-investment-valuation/501-dcf-valuation/images/01-overview.png" width="100%" alt="DCF Valuation (Power BI)"></a><br><sub>501 · Investment & valuation</sub><br><b><a href="powerbi/500-investment-valuation/501-dcf-valuation/">DCF Valuation</a></b><br>Value per share from free cash flow and WACC, sensitivity, scenarios and a football field.<br><sub>التقييم بالتدفقات النقدية المخصومة</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/500-investment-valuation/502-feasibility-study/"><img src="powerbi/500-investment-valuation/502-feasibility-study/images/01-overview.png" width="100%" alt="Feasibility Study (Power BI)"></a><br><sub>502 · Investment & valuation</sub><br><b><a href="powerbi/500-investment-valuation/502-feasibility-study/">Feasibility Study</a></b><br>NPV, IRR, payback, DSCR and what-if cases with a clear verdict.<br><sub>دراسة الجدوى</sub></td><td width="50%" valign="top"><a href="powerbi/600-zakat-tax-ksa/601-zakat-calculator/"><img src="powerbi/600-zakat-tax-ksa/601-zakat-calculator/images/01-overview.png" width="100%" alt="Zakat Calculator (Power BI)"></a><br><sub>601 · Zakat & tax (KSA)</sub><br><b><a href="powerbi/600-zakat-tax-ksa/601-zakat-calculator/">Zakat Calculator</a></b><br>Zakat base step by step under the 1445H regulations, and the provision check.<br><sub>حاسبة الزكاة</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="powerbi/700-inventory/701-inventory-management/"><img src="powerbi/700-inventory/701-inventory-management/images/01-overview.png" width="100%" alt="Inventory Management (Power BI)"></a><br><sub>701 · Inventory</sub><br><b><a href="powerbi/700-inventory/701-inventory-management/">Inventory Management</a></b><br>Moving-average stock value, turnover, slow and dead stock, and what to reorder.<br><sub>إدارة المخزون</sub></td><td width="50%" valign="top"><a href="powerbi/800-hr-payroll/801-hr-payroll/"><img src="powerbi/800-hr-payroll/801-hr-payroll/images/01-overview.png" width="100%" alt="HR & Payroll (KSA) (Power BI)"></a><br><sub>801 · HR & payroll</sub><br><b><a href="powerbi/800-hr-payroll/801-hr-payroll/">HR & Payroll (KSA)</a></b><br>Payroll, GOSI, Saudization, leave and end-of-service from the Excel payroll system.<br><sub>شؤون العاملين والرواتب</sub></td></tr>
+</table>
+
 ## Design principles
 
 - **One question per model.** Each workbook opens with the decision it supports, not with a template.
 - **Inputs are marked.** Change the blue input cells; everything else recalculates.
 - **Checks built in.** Balances, reconciliations and bridges are tested automatically on a `Checks` sheet.
-- **Bilingual.** Every model switches all labels between English and Arabic from one dropdown (on the `Start` or `Settings` sheet).
+- **Bilingual.** Every Excel model switches all labels between English and Arabic from one dropdown (on the `Start` or `Settings` sheet), and every tool page has an Arabic section.
 - **Saudi context.** GOSI, Zakat, VAT, WPS and SAR are built in where relevant.
 
 ## Quick start
 
-1. Open a tool folder under `excel/` and download the `.xlsx` file (**Download raw file**).
-2. Open it in Excel 2016 or later (Microsoft 365 recommended). LibreOffice also works for most models.
-3. Replace the blue inputs with your own figures and read the `Dashboard`.
+**Excel:** open a tool folder under `excel/`, download the `.xlsx` file (**Download raw file**), open it in Excel 2016 or later (Microsoft 365 recommended; LibreOffice also works for most models), replace the blue inputs with your own figures and read the `Dashboard`.
+
+**Power BI:** open a tool folder under `powerbi/`, download the `.pbix` file and open it in [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (free, Windows). To use your own numbers, follow the steps in that folder's README: fill in the Excel template, put it in `C:\FinanceToolkit\` and click **Refresh**.
 
 ## Disclaimer
 
@@ -83,9 +97,9 @@ All company names and figures in the sample cases are illustrative. The models s
 | 700 | المخزون |
 | 800 | الموارد البشرية والرواتب |
 
-13 ملفاً جاهزاً للاستخدام، كل ملف مبني حول سؤال مالي حقيقي ومعه حالة اختبار توضيحية. كل النماذج تعمل بمعادلات Excel فقط: بدون ماكرو وبدون إضافات. ولكل نموذج لوحة مؤشرات، ومنطقة مدخلات باللون الأزرق، وفحوصات تلقائية للتأكد من سلامة الأرقام.
+ملفات Excel ولوحات Power BI جاهزة للاستخدام، كل أداة مبنية حول سؤال مالي حقيقي ومعها حالة اختبار توضيحية. نماذج Excel تعمل بالمعادلات فقط: بدون ماكرو وبدون إضافات، ولكل نموذج منطقة مدخلات باللون الأزرق وفحوصات تلقائية للتأكد من سلامة الأرقام. وكل لوحة Power BI تقرأ ملف Excel واحداً تملؤه ببياناتك، فتعمل على أرقامك بضغطة Refresh.
 
-### الأدوات
+### أدوات Excel
 
 **📈 التقييم والتحليل المالي**
 
@@ -112,11 +126,15 @@ All company names and figures in the sample cases are illustrative. The models s
 
 - [حاسبة الزكاة](excel/600-zakat-tax-ksa/601-zakat-calculator/): الوعاء الزكوي من الميزانية الختامية وفق لائحة 1445هـ: توجيه الالتزامات والحسميات والحد الأدنى والأعلى والنسبة ومطابقة المخصص.
 
+### لوحات Power BI
+
+كل لوحات Power BI بصورها في [فولدر powerbi](powerbi/): القوائم المالية والتنبؤ بالفشل المالي وIFRS 18 ولوحة المدير المالي والموازنة والتدفقات النقدية والتحصيل والربحية وهندسة قائمة الطعام والتقييم ودراسة الجدوى والزكاة والمخزون والرواتب.
+
 ### طريقة الاستخدام
 
-1. افتح مجلد الأداة داخل `excel/` وحمّل ملف `.xlsx` (من زر **Download raw file**).
-2. افتحه على Excel 2016 أو أحدث (يفضل Microsoft 365).
-3. استبدل المدخلات الزرقاء بأرقامك واقرأ لوحة المؤشرات.
+**Excel:** افتح مجلد الأداة داخل `excel/` وحمّل ملف `.xlsx` (من زر **Download raw file**)، وافتحه على Excel 2016 أو أحدث (يفضل Microsoft 365)، واستبدل المدخلات الزرقاء بأرقامك واقرأ لوحة المؤشرات.
+
+**Power BI:** افتح مجلد اللوحة داخل `powerbi/` وحمّل ملف `.pbix` وافتحه على Power BI Desktop (مجاني). ولبياناتك: املأ ملف Excel الخاص باللوحة، وضعه في `C:\FinanceToolkit\`، واضغط **Refresh**.
 
 ### تنبيه
 
@@ -134,4 +152,4 @@ All company names and figures in the sample cases are illustrative. The models s
 
 ## License
 
-[CC BY 4.0](LICENSE): free to use, share and adapt, including commercially, with attribution.
+[CC BY 4.0](LICENSE): free to use, share and adapt, including commercially, with attribution: credit Ahmed Hamdy, link to this repository (https://github.com/ahioz/finance-toolkit) and say if you changed anything.

@@ -2,7 +2,7 @@
 
 **أعمار الديون وتوقع التحصيل**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/300-cash-working-capital/302-receivables-collection/) · [العربية](#arabic)
 
 > Customers paying 33 days late can tie up SAR 5.2M of your cash.
 

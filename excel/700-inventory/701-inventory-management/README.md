@@ -2,7 +2,7 @@
 
 **نظام إدارة المخازن**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/700-inventory/701-inventory-management/) · [العربية](#arabic)
 
 > Your stock count can be right while your inventory value is wrong. And a full warehouse can still be a cash problem.
 

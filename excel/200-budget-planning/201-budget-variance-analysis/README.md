@@ -2,7 +2,7 @@
 
 **الموازنة وتحليل الانحرافات**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/200-budget-planning/201-budget-vs-actual/) · [العربية](#arabic)
 
 > Revenue: +2.9% vs budget. EBITDA: -18.6%. Same company, same 11 months.
 

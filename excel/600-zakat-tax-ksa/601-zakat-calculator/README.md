@@ -2,7 +2,7 @@
 
 **حاسبة الزكاة**
 
-[⬅ All tools](../../../README.md) · [العربية](#arabic)
+[⬅ All tools](../../../README.md) · [Power BI version](../../../powerbi/600-zakat-tax-ksa/601-zakat-calculator/) · [العربية](#arabic)
 
 > Booked zakat: SAR 200K. Zakat actually due under the new rules: SAR 240K.
 
