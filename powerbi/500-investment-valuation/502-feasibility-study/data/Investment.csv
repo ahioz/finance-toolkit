@@ -1,0 +1,8 @@
+Item,Amount,UsefulLifeYears,Type
+Fit-out and decoration,950000,7,Fixed asset
+Coffee machines and roaster,680000,7,Fixed asset
+Kitchen and bakery equipment,260000,5,Fixed asset
+Furniture,180000,5,Fixed asset
+"IT, POS and sound",70000,3,Fixed asset
+"Licences, design and pre-opening",240000,5,Pre-operating
+Opening inventory,150000,0,Inventory
