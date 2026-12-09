@@ -1,0 +1,27 @@
+Code,Ratio,Pillar,Good,Weak
+rev_g,Revenue growth,Growth,0.08,0
+ebitda_g,EBITDA growth,Growth,0.08,0
+ni_g,Net income growth,Growth,0.08,0
+gm,Gross margin,Profitability,0.35,0.2
+ebitda_m,EBITDA margin,Profitability,0.15,0.08
+ebit_m,EBIT margin,Profitability,0.1,0.05
+nm,Net margin,Profitability,0.08,0.03
+roa,Return on assets (ROA),Profitability,0.06,0.02
+roe,Return on equity (ROE),Profitability,0.15,0.06
+roic,Return on invested capital (ROIC),Profitability,0.12,0.06
+cur,Current ratio,Liquidity,1.5,1
+quick,Quick ratio,Liquidity,1,0.7
+cash_r,Cash ratio,Liquidity,0.3,0.1
+dso,Days sales outstanding (DSO),Efficiency,45,90
+dio,Days inventory outstanding (DIO),Efficiency,60,120
+dpo,Days payables outstanding (DPO),Efficiency,60,30
+ccc,Cash conversion cycle (CCC),Efficiency,45,120
+at,Asset turnover,Efficiency,1.2,0.6
+de,Debt to equity,Leverage & solvency,0.5,1.5
+nd_ebitda,Net debt / EBITDA,Leverage & solvency,1.5,3.5
+icov,Interest coverage (EBIT / finance costs),Leverage & solvency,5,2
+eq_r,Equity ratio,Leverage & solvency,0.5,0.25
+cfo_ni,Operating cash flow / net income,Cash flow quality,1,0.6
+fcf_m,Free cash flow margin,Cash flow quality,0.05,0
+fcf_ebitda,Free cash flow / EBITDA,Cash flow quality,0.5,0.1
+cfo_debt,Operating cash flow / total debt,Cash flow quality,0.3,0.1
