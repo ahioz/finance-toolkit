@@ -1,0 +1,17 @@
+Customer,CreditLimit,Terms,UsualDaysLate,Segment
+Al Noor Hypermarkets,2500000,60,55,Modern trade
+Gulf Retail Group,1800000,60,12,Modern trade
+Riyadh Catering Co.,900000,45,20,Food service
+Eastern Hotels,1000000,60,70,Food service
+Jeddah Mini Markets,600000,30,8,Traditional trade
+Qassim Traders,500000,30,50,Traditional trade
+Madinah Restaurants,400000,30,15,Food service
+Coastal Foods,300000,30,120,Traditional trade
+Dammam Supermarkets,1200000,60,5,Modern trade
+Abha Family Stores,350000,30,18,Traditional trade
+Najd Hospitality,700000,45,80,Food service
+Taif Grocery Chain,450000,45,10,Traditional trade
+Red Sea Resorts,800000,60,95,Food service
+Hail Wholesale,300000,30,60,Traditional trade
+Capital Schools Catering,500000,45,3,Food service
+Yanbu Markets,250000,30,25,Traditional trade
