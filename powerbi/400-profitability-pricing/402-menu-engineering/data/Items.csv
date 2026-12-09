@@ -1,0 +1,21 @@
+Dish,Category,Units sold,Menu price,Recipe cost / portion
+Hummus,Appetizers,1450,18,3.2
+Fattoush,Appetizers,1300,22,4.5
+Lentil soup,Appetizers,520,16,2.6
+Cheese sambousek,Appetizers,380,24,6.8
+Stuffed vine leaves,Appetizers,240,28,9.5
+Chicken kabsa,Main courses,2100,45,16.5
+Lamb mandi,Main courses,520,85,30
+Mixed grill,Main courses,860,95,34
+Grilled hammour,Main courses,260,110,52
+Beef burger,Main courses,980,48,17
+Chicken shawarma plate,Main courses,1250,38,11
+Pasta alfredo,Main courses,310,44,13
+Kunafa,Desserts,900,32,7
+Um Ali,Desserts,640,28,5.5
+Cheesecake,Desserts,280,34,11
+Chocolate fondant,Desserts,210,36,9
+Fresh orange juice,Beverages,1500,17,4.8
+Mint lemonade,Beverages,1400,18,3
+Saudi coffee pot,Beverages,420,25,3.5
+Soft drinks,Beverages,1800,9,3.4
