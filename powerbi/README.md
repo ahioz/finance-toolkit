@@ -12,7 +12,7 @@ Power BI versions of the finance tools, using the same codes as the `excel/` fol
 
 | Code | Area | Status |
 |---|---|---|
-| 100 | Financial reporting | [101 Financial statement analysis](100-financial-reporting/101-statement-analysis/) · [104 IFRS 18 income statement](100-financial-reporting/104-ifrs18-income-statement/) · [105 CFO dashboard](100-financial-reporting/105-cfo-dashboard/) |
+| 100 | Financial reporting | [101 Financial statement analysis](100-financial-reporting/101-statement-analysis/) · [102 Financial distress prediction](100-financial-reporting/102-distress-prediction/) · [104 IFRS 18 income statement](100-financial-reporting/104-ifrs18-income-statement/) · [105 CFO dashboard](100-financial-reporting/105-cfo-dashboard/) |
 | 200 | Budget & planning | [201 Budget vs actual vs prior year](200-budget-planning/201-budget-vs-actual/) |
 | 300 | Cash & working capital | [301 13-week cash flow](300-cash-working-capital/301-cash-flow-13-week/) · [302 Receivables aging & collection](300-cash-working-capital/302-receivables-collection/) |
 | 400 | Profitability & pricing | [401 Product & customer profitability](400-profitability-pricing/401-product-customer-profitability/) · [402 Menu engineering](400-profitability-pricing/402-menu-engineering/) |

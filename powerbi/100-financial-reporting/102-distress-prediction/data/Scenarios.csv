@@ -1,0 +1,8 @@
+Assumption,Optimistic,Pessimistic,Severe stress,Custom
+Revenue change %,0.1,-0.1,-0.25,0
+Gross margin change (points),0.02,-0.02,-0.05,0
+Operating expense change %,-0.05,0.03,0.05,0
+New borrowing,0,50,100,0
+Interest rate on new debt,0.08,0.08,0.1,0.08
+Cash equity injection,100,0,0,0
+Share price change %,0.15,-0.15,-0.4,0

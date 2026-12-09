@@ -1,0 +1,32 @@
+Item,Value,Note
+Altman Z: safe above,2.99,Altman (1968)
+Altman Z: distress below,1.81,Altman (1968)
+Altman Z': safe above,2.9,Altman (1983)
+Altman Z': distress below,1.23,Altman (1983)
+Altman Z'': safe above,2.6,Altman (1995)
+Altman Z'': distress below,1.1,Altman (1995)
+Springate: failure below,0.862,Springate (1978)
+Taffler: safe above,0.3,Taffler (1983)
+Taffler: distress below,0.2,Taffler (1983)
+Grover: safe at or above,0.01,Grover (2001)
+Grover: distress at or below,-0.02,Grover (2001)
+Zmijewski: distress probability above,0.5,Zmijewski (1984)
+Ohlson: distress probability above,0.5,Ohlson (1980)
+Fulmer: failure below,0,Fulmer et al. (1984)
+Sherrod: class 1 at or above,25,Sherrod (1987)
+Sherrod: class 2 at or above,20,Sherrod (1987)
+Sherrod: class 3 at or above,5,Sherrod (1987)
+Sherrod: class 4 at or above,-5,Sherrod (1987); below it is class 5
+Kida: distress below,0,Kida (1980)
+Beneish: manipulation risk above,-1.78,Beneish (1999); some studies use -2.22
+Piotroski: strong at or above,8,Piotroski (2000)
+Piotroski: weak at or below,2,Piotroski (2000)
+Altman (recommended version),2,Double weight: the most widely used model
+Springate,1,
+Taffler,1,
+Grover,1,
+Zmijewski,1,
+Ohlson,1,"Needs the year before, so the first year is not scored"
+Fulmer,1,
+Sherrod,1,
+Kida,0,Zero by default: it flags distress for most healthy companies too
