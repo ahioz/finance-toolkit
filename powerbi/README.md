@@ -18,5 +18,5 @@ Power BI versions of the finance tools, using the same codes as the `excel/` fol
 | 400 | Profitability & pricing | [401 Product & customer profitability](400-profitability-pricing/401-product-customer-profitability/) |
 | 500 | Investment & valuation | [501 DCF valuation](500-investment-valuation/501-dcf-valuation/) · [502 Feasibility study](500-investment-valuation/502-feasibility-study/) |
 | 600 | Zakat & tax (KSA) | [601 Zakat calculator](600-zakat-tax-ksa/601-zakat-calculator/) |
-| 700 | Inventory | coming soon |
+| 700 | Inventory | [701 Inventory management](700-inventory/701-inventory-management/) |
 | 800 | HR & payroll | coming soon |

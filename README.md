@@ -25,7 +25,7 @@ powerbi/  → dashboards (.pbix) with sample data (CSV)
 | 400 | Profitability & pricing | [401 Break-even & profitability](excel/400-profitability-pricing/401-break-even-profitability/) · [402 Menu engineering](excel/400-profitability-pricing/402-menu-engineering/) | [401 Product & customer profitability](powerbi/400-profitability-pricing/401-product-customer-profitability/) |
 | 500 | Investment & valuation | [501 DCF valuation](excel/500-investment-valuation/501-dcf-valuation/) · [502 Feasibility study](excel/500-investment-valuation/502-feasibility-study/) | [501 DCF valuation](powerbi/500-investment-valuation/501-dcf-valuation/) · [502 Feasibility study](powerbi/500-investment-valuation/502-feasibility-study/) |
 | 600 | Zakat & tax (KSA) | [601 Zakat calculator](excel/600-zakat-tax-ksa/601-zakat-calculator/) | [601 Zakat calculator](powerbi/600-zakat-tax-ksa/601-zakat-calculator/) |
-| 700 | Inventory | [701 Inventory management](excel/700-inventory/701-inventory-management/) | coming soon |
+| 700 | Inventory | [701 Inventory management](excel/700-inventory/701-inventory-management/) | [701 Inventory management](powerbi/700-inventory/701-inventory-management/) |
 | 800 | HR & payroll | [801 HR & payroll (KSA)](excel/800-hr-payroll/801-hr-payroll/) | coming soon |
 
 ## Excel tools
