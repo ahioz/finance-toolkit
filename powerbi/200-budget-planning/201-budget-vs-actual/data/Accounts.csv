@@ -1,0 +1,19 @@
+AccountCode,AccountName,Line
+4010,Sales - rice and grains,Revenue
+4020,Sales - dairy,Revenue
+4030,Sales - snacks,Revenue
+5010,Cost of goods sold - rice and grains,Cost of sales
+5020,Cost of goods sold - dairy,Cost of sales
+5030,Cost of goods sold - snacks,Cost of sales
+5040,Freight-in and warehouse costs,Cost of sales
+5050,Depreciation - warehouse and fleet,Cost of sales - depreciation
+6010,Sales staff costs,Selling and distribution expenses
+6020,Marketing and promotions,Selling and distribution expenses
+6030,Delivery costs,Selling and distribution expenses
+6110,Admin staff costs,General and administrative expenses
+6120,"Rent, utilities and IT",General and administrative expenses
+6130,Professional fees,General and administrative expenses
+6140,Depreciation and amortisation - head office,General and administrative - depreciation and amortisation
+7010,Other income,Other operating income and expenses
+8110,Finance costs,"Finance costs, net"
+9010,Zakat,Income tax and zakat

@@ -13,7 +13,7 @@ Power BI versions of the finance tools, using the same codes as the `excel/` fol
 | Code | Area | Status |
 |---|---|---|
 | 100 | Financial reporting | [104 IFRS 18 income statement](100-financial-reporting/104-ifrs18-income-statement/) · [105 CFO dashboard](100-financial-reporting/105-cfo-dashboard/) |
-| 200 | Budget & planning | coming soon |
+| 200 | Budget & planning | [201 Budget vs actual vs prior year](200-budget-planning/201-budget-vs-actual/) |
 | 300 | Cash & working capital | coming soon |
 | 400 | Profitability & pricing | coming soon |
 | 500 | Investment & valuation | coming soon |
