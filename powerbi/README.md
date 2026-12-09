@@ -17,6 +17,6 @@ Power BI versions of the finance tools, using the same codes as the `excel/` fol
 | 300 | Cash & working capital | [301 13-week cash flow](300-cash-working-capital/301-cash-flow-13-week/) · [302 Receivables aging & collection](300-cash-working-capital/302-receivables-collection/) |
 | 400 | Profitability & pricing | [401 Product & customer profitability](400-profitability-pricing/401-product-customer-profitability/) |
 | 500 | Investment & valuation | [501 DCF valuation](500-investment-valuation/501-dcf-valuation/) · [502 Feasibility study](500-investment-valuation/502-feasibility-study/) |
-| 600 | Zakat & tax (KSA) | coming soon |
+| 600 | Zakat & tax (KSA) | [601 Zakat calculator](600-zakat-tax-ksa/601-zakat-calculator/) |
 | 700 | Inventory | coming soon |
 | 800 | HR & payroll | coming soon |
