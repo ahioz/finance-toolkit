@@ -54,6 +54,10 @@ Each dashboard opens with sample data. To use your own numbers, fill in its Exce
 <tr><td width="50%" valign="top"><a href="powerbi/700-inventory/701-inventory-management/"><img src="powerbi/700-inventory/701-inventory-management/images/01-overview.png" width="100%" alt="Inventory Management (Power BI)"></a><br><sub>701 · Inventory</sub><br><b><a href="powerbi/700-inventory/701-inventory-management/">Inventory Management</a></b><br>Moving-average stock value, turnover, slow and dead stock, and what to reorder.<br><sub>إدارة المخزون</sub></td><td width="50%" valign="top"><a href="powerbi/800-hr-payroll/801-hr-payroll/"><img src="powerbi/800-hr-payroll/801-hr-payroll/images/01-overview.png" width="100%" alt="HR & Payroll (KSA) (Power BI)"></a><br><sub>801 · HR & payroll</sub><br><b><a href="powerbi/800-hr-payroll/801-hr-payroll/">HR & Payroll (KSA)</a></b><br>Payroll, GOSI, Saudization, leave and end-of-service from the Excel payroll system.<br><sub>شؤون العاملين والرواتب</sub></td></tr>
 </table>
 
+## Guides
+
+- **[ERP Guide](https://github.com/ahioz/erp-guide)**: ERP from the start, from setup to the financial statements, with step-by-step guides for Odoo 20, Dynamics 365 Business Central, SAP S/4HANA and Oracle Fusion. English and Arabic.
+
 ## Design principles
 
 - **One question per model.** Each workbook opens with the decision it supports, not with a template.
@@ -129,6 +133,10 @@ All company names and figures in the sample cases are illustrative. The models s
 ### لوحات Power BI
 
 كل لوحات Power BI بصورها في [فولدر powerbi](powerbi/): القوائم المالية والتنبؤ بالفشل المالي وIFRS 18 ولوحة المدير المالي والموازنة والتدفقات النقدية والتحصيل والربحية وهندسة قائمة الطعام والتقييم ودراسة الجدوى والزكاة والمخزون والرواتب.
+
+### الأدلة
+
+- **[دليل أنظمة ERP](https://github.com/ahioz/erp-guide#arabic)**: نظام ERP من البداية، من التكويد حتى القوائم المالية، مع أدلة خطوة بخطوة لأنظمة Odoo 20 وDynamics 365 Business Central وSAP S/4HANA وOracle Fusion. بالعربية والإنجليزية.
 
 ### طريقة الاستخدام
 
