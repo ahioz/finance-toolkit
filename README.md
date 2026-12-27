@@ -57,6 +57,7 @@ Each dashboard opens with sample data. To use your own numbers, fill in its Exce
 ## Guides
 
 - **[ERP Guide](https://github.com/ahioz/erp-guide)**: ERP from the start, from setup to the financial statements, with step-by-step guides for Odoo 20, Dynamics 365 Business Central, SAP S/4HANA and Oracle Fusion. English and Arabic.
+- **[Accounting Guide](https://github.com/ahioz/accounting-guide)**: free accounting guides, starting with every IFRS number and what it means. English and Arabic.
 
 ## Design principles
 
@@ -137,6 +138,7 @@ All company names and figures in the sample cases are illustrative. The models s
 ### الأدلة
 
 - **[دليل أنظمة ERP](https://github.com/ahioz/erp-guide#arabic)**: نظام ERP من البداية، من التكويد حتى القوائم المالية، مع أدلة خطوة بخطوة لأنظمة Odoo 20 وDynamics 365 Business Central وSAP S/4HANA وOracle Fusion. بالعربية والإنجليزية.
+- **[دليل المحاسبة](https://github.com/ahioz/accounting-guide#arabic)**: أدلة محاسبية مجانية، أولها كل أرقام IFRS وماذا تعني. بالعربية والإنجليزية.
 
 ### طريقة الاستخدام
 
