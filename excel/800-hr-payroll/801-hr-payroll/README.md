@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`HR_Payroll_System_EN_AR.xlsx`](HR_Payroll_System_EN_AR.xlsx) (English + Arabic in one file)
+- [`HR_Payroll_System_EN_AR.xlsx`](HR_Payroll_System_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/800-hr-payroll/801-hr-payroll/HR_Payroll_System_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -86,7 +86,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`HR_Payroll_System_EN_AR.xlsx`](HR_Payroll_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`HR_Payroll_System_EN_AR.xlsx`](HR_Payroll_System_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/800-hr-payroll/801-hr-payroll/HR_Payroll_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 نظام متكامل لشؤون الموظفين والرواتب على Excel، مبني على الأنظمة السعودية: الحضور والرواتب والتأمينات وحماية الأجور والإجازات ونهاية الخدمة لحتى 150 موظفاً.
 

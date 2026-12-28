@@ -21,8 +21,8 @@ Download [`Statement-Analysis.pbix`](Statement-Analysis.pbix) and open it. It co
 ### Use your own numbers (about 20 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Statement-Analysis.pbix`](Statement-Analysis.pbix), the dashboard
-- [`Statements-Data-Template.xlsx`](Statements-Data-Template.xlsx), the Excel file you fill in
+- [`Statement-Analysis.pbix`](Statement-Analysis.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/100-financial-reporting/101-statement-analysis/Statement-Analysis.pbix), the dashboard
+- [`Statements-Data-Template.xlsx`](Statements-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/100-financial-reporting/101-statement-analysis/Statements-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Statements-Data-Template.xlsx` into it. The full path must be:
 

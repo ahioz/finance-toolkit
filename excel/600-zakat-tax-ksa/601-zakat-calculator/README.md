@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Zakat_Calculator_ZATCA_EN_AR.xlsx`](Zakat_Calculator_ZATCA_EN_AR.xlsx) (English + Arabic in one file)
+- [`Zakat_Calculator_ZATCA_EN_AR.xlsx`](Zakat_Calculator_ZATCA_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/600-zakat-tax-ksa/601-zakat-calculator/Zakat_Calculator_ZATCA_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -80,7 +80,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Zakat_Calculator_ZATCA_EN_AR.xlsx`](Zakat_Calculator_ZATCA_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Zakat_Calculator_ZATCA_EN_AR.xlsx`](Zakat_Calculator_ZATCA_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/600-zakat-tax-ksa/601-zakat-calculator/Zakat_Calculator_ZATCA_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 منذ 2024 يُحسب الوعاء الزكوي وفق اللائحة التنفيذية الجديدة للزكاة (1445هـ). الطريقة تغيرت: الأرصدة الختامية، وربط الالتزامات بالأصول التي تمولها، وحد أدنى وحد أعلى للوعاء.
 

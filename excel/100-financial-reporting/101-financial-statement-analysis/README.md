@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Financial_Statement_Analysis_Dashboard_EN_AR.xlsx`](Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) (English + Arabic in one file)
+- [`Financial_Statement_Analysis_Dashboard_EN_AR.xlsx`](Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/101-financial-statement-analysis/Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -74,7 +74,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Financial_Statement_Analysis_Dashboard_EN_AR.xlsx`](Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Financial_Statement_Analysis_Dashboard_EN_AR.xlsx`](Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/101-financial-statement-analysis/Financial_Statement_Analysis_Dashboard_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 في الربحية وحدها، تحصل هذه الشركة على 94 من 100. وفي جودة التدفق النقدي تحصل على صفر.
 

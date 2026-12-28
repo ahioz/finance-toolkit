@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Budget_Variance_Analysis_EN_AR.xlsx`](Budget_Variance_Analysis_EN_AR.xlsx) (English + Arabic in one file)
+- [`Budget_Variance_Analysis_EN_AR.xlsx`](Budget_Variance_Analysis_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/200-budget-planning/201-budget-variance-analysis/Budget_Variance_Analysis_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -80,7 +80,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Budget_Variance_Analysis_EN_AR.xlsx`](Budget_Variance_Analysis_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Budget_Variance_Analysis_EN_AR.xlsx`](Budget_Variance_Analysis_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/200-budget-planning/201-budget-variance-analysis/Budget_Variance_Analysis_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 جملة "الإيرادات أعلى من الموازنة" قد تكون أكثر جملة مضللة في الاجتماع الشهري، لأنها تخفي أين ذهب الهامش.
 

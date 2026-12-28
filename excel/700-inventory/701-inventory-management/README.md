@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Inventory_Management_System_EN_AR.xlsx`](Inventory_Management_System_EN_AR.xlsx) (English + Arabic in one file)
+- [`Inventory_Management_System_EN_AR.xlsx`](Inventory_Management_System_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/700-inventory/701-inventory-management/Inventory_Management_System_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -81,7 +81,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Inventory_Management_System_EN_AR.xlsx`](Inventory_Management_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Inventory_Management_System_EN_AR.xlsx`](Inventory_Management_System_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/700-inventory/701-inventory-management/Inventory_Management_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 نظام متكامل لإدارة المخازن على Excel: بيانات الأصناف، والحركة بين المستودعات، والتكلفة بالمتوسط المرجح المتحرك، والتحليل الذي يوضح أي مخزون يحجز السيولة.
 

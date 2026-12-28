@@ -21,8 +21,8 @@ Download [`HR-Payroll.pbix`](HR-Payroll.pbix) and open it. It comes with the sam
 ### Use your own payroll
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`HR-Payroll.pbix`](HR-Payroll.pbix), the dashboard
-- [`HR_Payroll_System_EN_AR.xlsx`](../../../excel/800-hr-payroll/801-hr-payroll/HR_Payroll_System_EN_AR.xlsx), the Excel payroll system
+- [`HR-Payroll.pbix`](HR-Payroll.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/800-hr-payroll/801-hr-payroll/HR-Payroll.pbix), the dashboard
+- [`HR_Payroll_System_EN_AR.xlsx`](../../../excel/800-hr-payroll/801-hr-payroll/HR_Payroll_System_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/800-hr-payroll/801-hr-payroll/HR_Payroll_System_EN_AR.xlsx), the Excel payroll system
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `HR_Payroll_System_EN_AR.xlsx` into it. The full path must be:
 

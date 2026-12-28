@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`DCF_Valuation_Model_EN_AR.xlsx`](DCF_Valuation_Model_EN_AR.xlsx) (English + Arabic in one file)
+- [`DCF_Valuation_Model_EN_AR.xlsx`](DCF_Valuation_Model_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/500-investment-valuation/501-dcf-valuation/DCF_Valuation_Model_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -74,7 +74,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`DCF_Valuation_Model_EN_AR.xlsx`](DCF_Valuation_Model_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`DCF_Valuation_Model_EN_AR.xlsx`](DCF_Valuation_Model_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/500-investment-valuation/501-dcf-valuation/DCF_Valuation_Model_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 هذه هي الحقيقة غير المريحة في معظم تقييمات DCF، ولهذا الافتراضات أهم من الجدول نفسه.
 

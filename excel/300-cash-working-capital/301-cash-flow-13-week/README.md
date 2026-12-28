@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`13_Week_Cash_Flow_Forecast_EN_AR.xlsx`](13_Week_Cash_Flow_Forecast_EN_AR.xlsx) (English + Arabic in one file)
+- [`13_Week_Cash_Flow_Forecast_EN_AR.xlsx`](13_Week_Cash_Flow_Forecast_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/300-cash-working-capital/301-cash-flow-13-week/13_Week_Cash_Flow_Forecast_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -80,7 +80,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`13_Week_Cash_Flow_Forecast_EN_AR.xlsx`](13_Week_Cash_Flow_Forecast_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`13_Week_Cash_Flow_Forecast_EN_AR.xlsx`](13_Week_Cash_Flow_Forecast_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/300-cash-working-capital/301-cash-flow-13-week/13_Week_Cash_Flow_Forecast_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 الربح يخبرك إن كان النشاط ناجحاً. وتوقع النقد لـ 13 أسبوعاً يخبرك إن كانت الشركة ستعبر الربع القادم بأمان.
 

@@ -21,8 +21,8 @@ Download [`Budget-vs-Actual.pbix`](Budget-vs-Actual.pbix) and open it. It comes 
 ### Use your own numbers (about 15 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Budget-vs-Actual.pbix`](Budget-vs-Actual.pbix), the dashboard
-- [`Budget-Data-Template.xlsx`](Budget-Data-Template.xlsx), the Excel file you fill in
+- [`Budget-vs-Actual.pbix`](Budget-vs-Actual.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/200-budget-planning/201-budget-vs-actual/Budget-vs-Actual.pbix), the dashboard
+- [`Budget-Data-Template.xlsx`](Budget-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/200-budget-planning/201-budget-vs-actual/Budget-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Budget-Data-Template.xlsx` into it. The full path must be:
 

@@ -49,8 +49,8 @@ Download [`IFRS18-Income-Statement.pbix`](IFRS18-Income-Statement.pbix) and open
 ### Use your own numbers (about 30 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`IFRS18-Income-Statement.pbix`](IFRS18-Income-Statement.pbix), the dashboard
-- [`IFRS18-Data-Template.xlsx`](IFRS18-Data-Template.xlsx), the Excel file you fill in
+- [`IFRS18-Income-Statement.pbix`](IFRS18-Income-Statement.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/100-financial-reporting/104-ifrs18-income-statement/IFRS18-Income-Statement.pbix), the dashboard
+- [`IFRS18-Data-Template.xlsx`](IFRS18-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/100-financial-reporting/104-ifrs18-income-statement/IFRS18-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `IFRS18-Data-Template.xlsx` into it. The full path must be:
 

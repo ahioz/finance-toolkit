@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`AR_Aging_Collection_Forecast_EN_AR.xlsx`](AR_Aging_Collection_Forecast_EN_AR.xlsx) (English + Arabic in one file)
+- [`AR_Aging_Collection_Forecast_EN_AR.xlsx`](AR_Aging_Collection_Forecast_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/300-cash-working-capital/302-ar-aging-collection-forecast/AR_Aging_Collection_Forecast_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -81,7 +81,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`AR_Aging_Collection_Forecast_EN_AR.xlsx`](AR_Aging_Collection_Forecast_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`AR_Aging_Collection_Forecast_EN_AR.xlsx`](AR_Aging_Collection_Forecast_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/300-cash-working-capital/302-ar-aging-collection-forecast/AR_Aging_Collection_Forecast_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 تقرير أعمار الديون يوضح من يدين بكم. لكنه لا يوضح متى سيصل النقد، ولا كم منه لن يصل أبداً.
 

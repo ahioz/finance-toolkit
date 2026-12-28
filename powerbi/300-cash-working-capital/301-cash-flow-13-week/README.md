@@ -21,8 +21,8 @@ Download [`Cash-Flow-13-Week.pbix`](Cash-Flow-13-Week.pbix) and open it. It come
 ### Use your own numbers (about 20 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Cash-Flow-13-Week.pbix`](Cash-Flow-13-Week.pbix), the dashboard
-- [`Cash-Data-Template.xlsx`](Cash-Data-Template.xlsx), the Excel file you fill in
+- [`Cash-Flow-13-Week.pbix`](Cash-Flow-13-Week.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/300-cash-working-capital/301-cash-flow-13-week/Cash-Flow-13-Week.pbix), the dashboard
+- [`Cash-Data-Template.xlsx`](Cash-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/300-cash-working-capital/301-cash-flow-13-week/Cash-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Cash-Data-Template.xlsx` into it. The full path must be:
 

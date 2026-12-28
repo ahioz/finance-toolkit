@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Accounting_System_EN_AR.xlsx`](Accounting_System_EN_AR.xlsx) (English + Arabic in one file)
+- [`Accounting_System_EN_AR.xlsx`](Accounting_System_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/103-accounting-system/Accounting_System_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -86,7 +86,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Accounting_System_EN_AR.xlsx`](Accounting_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Accounting_System_EN_AR.xlsx`](Accounting_System_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/103-accounting-system/Accounting_System_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 نظام محاسبي متكامل على Excel للشركات الصغيرة والمتوسطة: تُدخل البيانات في مكان واحد فقط، دفتر القيود، وكل الباقي يُبنى تلقائياً، من الأستاذ العام حتى إقرار ضريبة القيمة المضافة.
 

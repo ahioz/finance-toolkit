@@ -21,8 +21,8 @@ Download [`DCF-Valuation.pbix`](DCF-Valuation.pbix) and open it. It comes with s
 ### Use your own numbers (about 20 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`DCF-Valuation.pbix`](DCF-Valuation.pbix), the dashboard
-- [`DCF-Data-Template.xlsx`](DCF-Data-Template.xlsx), the Excel file you fill in
+- [`DCF-Valuation.pbix`](DCF-Valuation.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/500-investment-valuation/501-dcf-valuation/DCF-Valuation.pbix), the dashboard
+- [`DCF-Data-Template.xlsx`](DCF-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/500-investment-valuation/501-dcf-valuation/DCF-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `DCF-Data-Template.xlsx` into it. The full path must be:
 

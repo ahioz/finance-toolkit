@@ -21,8 +21,8 @@ Download [`Menu-Engineering.pbix`](Menu-Engineering.pbix) and open it. It comes 
 ### Use your own numbers (about 15 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Menu-Engineering.pbix`](Menu-Engineering.pbix), the dashboard
-- [`Menu-Data-Template.xlsx`](Menu-Data-Template.xlsx), the Excel file you fill in
+- [`Menu-Engineering.pbix`](Menu-Engineering.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/400-profitability-pricing/402-menu-engineering/Menu-Engineering.pbix), the dashboard
+- [`Menu-Data-Template.xlsx`](Menu-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/400-profitability-pricing/402-menu-engineering/Menu-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Menu-Data-Template.xlsx` into it. The full path must be:
 

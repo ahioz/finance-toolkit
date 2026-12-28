@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Break_Even_Profitability_EN_AR.xlsx`](Break_Even_Profitability_EN_AR.xlsx) (English + Arabic in one file)
+- [`Break_Even_Profitability_EN_AR.xlsx`](Break_Even_Profitability_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/400-profitability-pricing/401-break-even-profitability/Break_Even_Profitability_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -81,7 +81,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Break_Even_Profitability_EN_AR.xlsx`](Break_Even_Profitability_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Break_Even_Profitability_EN_AR.xlsx`](Break_Even_Profitability_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/400-profitability-pricing/401-break-even-profitability/Break_Even_Profitability_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 الخصومات تبدو كأنها نمو. لكن مع هامش مساهمة 37%، غالباً تكون العكس.
 

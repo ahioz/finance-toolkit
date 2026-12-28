@@ -21,8 +21,8 @@ Download [`Receivables-Dashboard.pbix`](Receivables-Dashboard.pbix) and open it.
 ### Use your own numbers (about 15 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Receivables-Dashboard.pbix`](Receivables-Dashboard.pbix), the dashboard
-- [`AR-Data-Template.xlsx`](AR-Data-Template.xlsx), the Excel file you fill in
+- [`Receivables-Dashboard.pbix`](Receivables-Dashboard.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/300-cash-working-capital/302-receivables-collection/Receivables-Dashboard.pbix), the dashboard
+- [`AR-Data-Template.xlsx`](AR-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/300-cash-working-capital/302-receivables-collection/AR-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `AR-Data-Template.xlsx` into it. The full path must be:
 

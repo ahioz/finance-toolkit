@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Menu_Engineering_EN_AR.xlsx`](Menu_Engineering_EN_AR.xlsx) (English + Arabic in one file)
+- [`Menu_Engineering_EN_AR.xlsx`](Menu_Engineering_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/400-profitability-pricing/402-menu-engineering/Menu_Engineering_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -78,7 +78,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Menu_Engineering_EN_AR.xlsx`](Menu_Engineering_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Menu_Engineering_EN_AR.xlsx`](Menu_Engineering_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/400-profitability-pricing/402-menu-engineering/Menu_Engineering_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 معظم قوائم الطعام تُسعَّر مرة واحدة ثم تُترك. وتقارير المبيعات توضح ما يُباع، وليس ما يربح.
 

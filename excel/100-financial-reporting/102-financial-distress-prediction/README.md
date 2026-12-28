@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Financial_Distress_Prediction_Models_EN_AR.xlsx`](Financial_Distress_Prediction_Models_EN_AR.xlsx) (English + Arabic in one file)
+- [`Financial_Distress_Prediction_Models_EN_AR.xlsx`](Financial_Distress_Prediction_Models_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/102-financial-distress-prediction/Financial_Distress_Prediction_Models_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -84,7 +84,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Financial_Distress_Prediction_Models_EN_AR.xlsx`](Financial_Distress_Prediction_Models_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Financial_Distress_Prediction_Models_EN_AR.xlsx`](Financial_Distress_Prediction_Models_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/102-financial-distress-prediction/Financial_Distress_Prediction_Models_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 النموذج الواحد مجرد رأي. هذا الملف يشغّل **12 نموذجاً جنباً إلى جنب** على قوائم خمس سنوات، ويجمعها في مؤشر خطر واحد من 0 إلى 100، لترى متى تتفق الإشارات.
 

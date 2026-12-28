@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Management_Cockpit_EN_AR.xlsx`](Management_Cockpit_EN_AR.xlsx) (English + Arabic in one file)
+- [`Management_Cockpit_EN_AR.xlsx`](Management_Cockpit_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/106-management-cockpit/Management_Cockpit_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What it does
 
@@ -91,7 +91,7 @@ The zakat figure is an indicative estimate for follow-up, not a zakat return. Fo
 
 ### التحميل
 
-- [`Management_Cockpit_EN_AR.xlsx`](Management_Cockpit_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Management_Cockpit_EN_AR.xlsx`](Management_Cockpit_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/100-financial-reporting/106-management-cockpit/Management_Cockpit_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 ### ماذا تفعل
 

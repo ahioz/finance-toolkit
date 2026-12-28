@@ -10,7 +10,7 @@
 
 ## Download
 
-- [`Feasibility_Study_EN_AR.xlsx`](Feasibility_Study_EN_AR.xlsx) (English + Arabic in one file)
+- [`Feasibility_Study_EN_AR.xlsx`](Feasibility_Study_EN_AR.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/excel/500-investment-valuation/502-feasibility-study/Feasibility_Study_EN_AR.xlsx) (English + Arabic in one file)
 
 ## What's inside
 
@@ -83,7 +83,7 @@ Built with Excel formulas only: no macros, no add-ins. [Original LinkedIn post (
 
 ### التحميل
 
-- [`Feasibility_Study_EN_AR.xlsx`](Feasibility_Study_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
+- [`Feasibility_Study_EN_AR.xlsx`](Feasibility_Study_EN_AR.xlsx) · [⬇ تحميل مباشر](https://github.com/ahioz/finance-toolkit/raw/main/excel/500-investment-valuation/502-feasibility-study/Feasibility_Study_EN_AR.xlsx) (عربي وإنجليزي في ملف واحد)
 
 أغلب دراسات الجدوى تتوقف عند "المشروع يربح في السنة الثالثة". لكن المستثمر والبنك يسألان أسئلة أصعب: متى يعود المال؟ ماذا لو جاءت المبيعات أقل بـ 20%؟ وهل يستطيع المشروع سداد القرض من السنة الأولى؟
 

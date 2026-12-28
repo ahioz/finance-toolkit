@@ -21,8 +21,8 @@ Download [`Profitability-Dashboard.pbix`](Profitability-Dashboard.pbix) and open
 ### Use your own numbers (about 20 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Profitability-Dashboard.pbix`](Profitability-Dashboard.pbix), the dashboard
-- [`Profit-Data-Template.xlsx`](Profit-Data-Template.xlsx), the Excel file you fill in
+- [`Profitability-Dashboard.pbix`](Profitability-Dashboard.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/400-profitability-pricing/401-product-customer-profitability/Profitability-Dashboard.pbix), the dashboard
+- [`Profit-Data-Template.xlsx`](Profit-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/400-profitability-pricing/401-product-customer-profitability/Profit-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Profit-Data-Template.xlsx` into it. The full path must be:
 

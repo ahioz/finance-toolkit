@@ -21,8 +21,8 @@ Download [`Inventory-Management.pbix`](Inventory-Management.pbix) and open it. I
 ### Use your own numbers (about 30 minutes the first time)
 
 **Step 1. Download two files.** Click each file name, then the download button (↓) at the top right of the page:
-- [`Inventory-Management.pbix`](Inventory-Management.pbix), the dashboard
-- [`Inventory-Data-Template.xlsx`](Inventory-Data-Template.xlsx), the Excel file you fill in
+- [`Inventory-Management.pbix`](Inventory-Management.pbix) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/700-inventory/701-inventory-management/Inventory-Management.pbix), the dashboard
+- [`Inventory-Data-Template.xlsx`](Inventory-Data-Template.xlsx) · [⬇ Direct download](https://github.com/ahioz/finance-toolkit/raw/main/powerbi/700-inventory/701-inventory-management/Inventory-Data-Template.xlsx), the Excel file you fill in
 
 **Step 2. Put the Excel file in the right place.** Create a folder called `FinanceToolkit` on your C: drive and move `Inventory-Data-Template.xlsx` into it. The full path must be:
 
